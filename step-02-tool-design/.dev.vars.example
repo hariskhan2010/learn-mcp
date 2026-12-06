@@ -1,0 +1,3 @@
+# Copy this file to .dev.vars for local secrets. .dev.vars is git-ignored, so real values never reach GitHub.
+# Step 1 needs no secrets yet. Later steps add placeholders here, for example:
+# BETTER_AUTH_SECRET=replace-me
