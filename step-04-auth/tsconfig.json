@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    // TypeScript only checks the code; Wrangler (esbuild) bundles it, so tsc emits nothing.
+    "noEmit": true,
+    "strict": true,
+    "target": "es2024",
+    "lib": ["es2024"],
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "isolatedModules": true,
+    "skipLibCheck": true,
+    "types": ["./worker-configuration.d.ts", "node", "@cloudflare/vitest-plugin/types"]
+  },
+  "include": ["src", "test", "vitest.config.ts"]
+}

@@ -1,0 +1,5 @@
+# Copy this file to .dev.vars for local secrets. .dev.vars is git-ignored, so real values never reach GitHub.
+# Generate a secret with: node -e "console.log(crypto.randomBytes(32).toString('base64'))"
+BETTER_AUTH_SECRET=replace-me-with-a-long-random-string
+# Local URL for npm run dev (the deployed Worker uses the value in wrangler.jsonc).
+BETTER_AUTH_URL=http://localhost:8787
